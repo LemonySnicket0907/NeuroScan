@@ -1,0 +1,6 @@
+{
+  "name": "NeuroScan AI",
+  "description": "Binary Brain MRI Tumour Classification using Deep Learning (TUMOUR vs NO_TUMOUR) with DICOM MR & PNG/JPG/JPEG ingestion, strict MRI-vs-CT separation, dataset duplication audit, encrypted local storage, and PDF research reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,15 @@
+# NeuroScan AI — Offline CNN Training & Holdout Evaluation Dependencies (Phase 1)
+# Note: prepare_manifest.py also runs with Python >=3.10 standard library alone
+# (using pydicom / Pillow automatically when installed for compressed DICOMs and full RGB chroma checks).
+
+# Core numerical & medical imaging
+numpy>=1.26.0,<3.0.0
+pydicom>=2.4.0,<4.0.0
+pillow>=10.0.0,<12.0.0
+scikit-learn>=1.4.0,<2.0.0
+
+# PyTorch CNN training & ONNX export (Phase 1B)
+torch>=2.2.0,<3.0.0
+torchvision>=0.17.0,<1.0.0
+onnx>=1.15.0,<2.0.0
+onnxruntime>=1.17.0,<2.0.0
